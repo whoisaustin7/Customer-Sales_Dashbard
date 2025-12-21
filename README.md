@@ -1,8 +1,9 @@
-Sales & Customer Dashboard
-Introduction
+Sales & Customer Dashboard:
+
+Introduction:
 This project showcases a comprehensive approach to analyzing and visualizing sales and customer performance data using Tableau. The project includes two interconnected dashboards: the Sales Dashboard and the Customer Dashboard, each designed to meet specific user requirements for sales performance and customer analysis.
 
-Project Overview
+Project Overview:
 The goal of this project is to provide stakeholders, including sales managers and executives, with actionable insights into sales trends and customer behaviors. The dashboards are designed with flexibility, interactivity, and clarity in mind, ensuring that users can easily navigate and filter the data to meet their needs.
 
 User Requirements
