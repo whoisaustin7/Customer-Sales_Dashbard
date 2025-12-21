@@ -98,9 +98,4 @@ Users can filter data by product information (category and subcategory) and loca
   - Added legends, inner/outer padding, and necessary spacing.
   - Incorporated dynamic filters and interactive icons for seamless navigation.
 
-## Results
-**Sales Dashboard**
-Sales Dashboard
 
-**Customer Dashboard**
-Customer Dashboard
