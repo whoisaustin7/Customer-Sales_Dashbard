@@ -78,7 +78,7 @@ Interactive icons allow seamless navigation between the two.
 
 ---
 
-![Sales Dashboard](screenshots/sales-dashboard.png)
+![Sales Dashboard](sales-dashboard.png)
 
 ---
 
@@ -103,7 +103,7 @@ Interactive icons allow seamless navigation between the two.
 
 ---
 
-![Customer Dashboard](screenshots/customer-dashboard.png)
+![Customer Dashboard](customer-dashboard.png)
 
 ---
 
