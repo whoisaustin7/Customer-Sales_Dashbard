@@ -152,5 +152,8 @@ This dashboard pair enables sales and marketing stakeholders to:
 📌 GitHub Repository:
 <https://github.com/whoisaustin7/Sales_Customer_Dashboard>
 
+---
+
+## 📎 Note
 
 This project was built against formal **user requirements** covering the Sales and Customer dashboards, using Tableau Desktop and calculated fields for all modeling and visualizations.
