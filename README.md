@@ -1,101 +1,156 @@
-# Sales & Customer Dashboard
+# 🛒 Sales & Customer Analysis – Tableau Dashboard
 
-## Introduction
-This project showcases a comprehensive approach to analyzing and visualizing sales and customer performance data using Tableau. The project includes two interconnected dashboards: the Sales Dashboard and the Customer Dashboard, each designed to meet specific user requirements for sales performance and customer analysis.
+A two-part **Tableau analytics dashboard** built to analyze sales performance and customer behavior, delivering actionable insights across **revenue trends, product performance, and customer value**.
+This project focuses on translating formal **user requirements** into a clean data model, calculated fields, and a professional, stakeholder-ready dashboard pair.
 
-## Project Overview
-The goal of this project is to provide stakeholders, including sales managers and executives, with actionable insights into sales trends and customer behaviors. The dashboards are designed with flexibility, interactivity, and clarity in mind, ensuring that users can easily navigate and filter the data to meet their needs.
+---
 
-## User Requirements
+## 📌 Project Overview
 
-### Sales Dashboard
+Retail and sales organizations generate large volumes of transactional data across products, regions, and customers daily. Turning that raw data into **decisions** — on pricing, inventory, marketing spend, and customer retention — requires a structured analytics layer.
+This project was built against formal user requirements and delivers **two interconnected Tableau dashboards**: a Sales Dashboard covering revenue and product trends, and a Customer Dashboard covering customer behavior and value.
 
-#### Dashboard Purpose
-The Sales Dashboard aims to present an overview of sales metrics and trends, enabling users to analyze year-over-year sales performance and identify key trends.
+---
 
-#### Key Features
-**KPI Overview:**
-- Displays a summary of total sales, profits, and quantity for the current and previous years.
+## 🎯 Business Objectives
 
-**Sales Trends:**
-- Presents data for each KPI on a monthly basis, comparing the current year with the previous year.
-- Highlights months with the highest and lowest sales for easy recognition.
+- Track total sales, profit, and quantity trends year-over-year
+- Compare performance across product subcategories and profit margins
+- Monitor weekly sales and profit trends against average benchmarks
+- Understand customer segments by order volume and loyalty
+- Identify top customers by profitability for retention and account focus
+- Support pricing, marketing, and inventory decisions with data
 
-**Product Subcategory Comparison:**
-- Compares sales performance across different product subcategories for both years.
-- Includes a comparison of sales with profit margins.
+---
 
-**Weekly Sales & Profit Trends:**
-- Displays weekly sales and profit data for the current year.
-- Shows average weekly values and highlights weeks that are above or below average.
+## 📂 Dataset Overview
 
-### Customer Dashboard
+The dataset is **transaction-level sales data** modeled around sales and customer records, including:
 
-#### Dashboard Purpose
-The Customer Dashboard provides an overview of customer data, trends, and behaviors. It helps marketing teams and management understand customer segments and improve customer satisfaction.
+- Order Date, Order ID
+- Product Category and Subcategory
+- Sales, Profit, and Quantity
+- Customer ID and Customer Name
+- Region, State, City
+- Order count and order history per customer
 
-#### Key Features
-**KPI Overview:**
-- Displays a summary of the total number of customers, total sales per customer, and the total number of orders for both the current and previous years.
+---
 
-**Customer Trends:**
-- Presents monthly data for each KPI, comparing the current year with the previous year.
-- Highlights months with the highest and lowest customer-related metrics.
+## 🧱 Dashboard Architecture
 
-**Customer Distribution by Number of Orders:**
-- Represents the distribution of customers based on the number of orders placed, providing insights into customer behavior, loyalty, and engagement.
+The report is structured into **two interconnected dashboards**, each serving a specific set of user requirements:
 
-**Top 10 Customers by Profit:**
-- Lists the top 10 customers who have generated the highest profits, including details like rank, number of orders, current sales, profit, and the last order date.
+1. Sales Dashboard
+2. Customer Dashboard
 
-## Design & Interactivity
+Interactive icons allow seamless navigation between the two.
 
-### Dashboard Design
-To meet the design requirements, I created mockups for the Sales Dashboard and Customer Dashboard to visualize the layout and key elements:
+---
 
-- **Sales & Customer Mockup:** This mockup was used to plan the visual structure of both dashboards, ensuring that all required elements are appropriately placed and visually coherent. Sales   Customer Mockup
-- **Container Mockup:** This mockup outlines the container structure used in the dashboards, with vertical and horizontal containers ensuring a flexible and organized layout. Container Mockup
+## 📊 Dashboard-wise Business Explanation
 
-### Interactivity
-The dashboards are designed with user interactivity in mind:
+---
 
-- **Dynamic Year Selection:** Users can select any desired year to view historical data.
-- **Easy Navigation:** Users can seamlessly navigate between the Sales and Customer dashboards using interactive icons.
-- **Interactive Charts:** The dashboards allow users to filter data directly through the charts, enhancing the data exploration experience.
+### 1️⃣ Sales Dashboard
 
-### Data Filters
-Users can filter data by product information (category and subcategory) and location information (region, state, city) to gain specific insights relevant to their needs.
+**Business Requirement** Give stakeholders an overview of sales metrics and trends, enabling year-over-year performance analysis and quick identification of top and bottom performers.
 
-## Project Workflow
+**KPIs Displayed**
 
-### 1. Analyze Requirements
-- Collected user requirements and defined key objectives.
-- Selected the appropriate chart types for each KPI.
-- Created initial mockups to visualize dashboard layouts.
+- Total Sales — **$733K** (▲ 20.4% vs. PY)
+- Total Profit — **$93K** (▲ 12.5% vs. PY)
+- Total Quantity — **12K units** (▲ 26.8% vs. PY)
 
-### 2. Build Data Source
-- Connected to the data source and established connections in Tableau.
-- Created a comprehensive data model to support analysis.
-- Renamed fields and tables for clarity and consistency.
-- Verified and adjusted data types to ensure accuracy.
-- Thoroughly analyzed and understood the data for meaningful insights.
+**Key Features**
 
-### 3. Build Charts
-- Developed and tested calculated fields to support visualizations.
-- Constructed charts based on mockups and requirements.
-- Formatted charts by:
-  - Removing unnecessary lines and grids.
-  - Cleaning up axes and headers for readability.
-  - Applying consistent coloring and adding informative tooltips.
+- **KPI Overview** cards summarizing total sales ($733K), total profit ($93K), and total quantity (12K), each with a YoY % change and a sparkline marking the highest and lowest month
+- **Sales Trends** chart plotting each KPI on a monthly basis, 2023 vs. 2022, with highest and lowest months called out
+- **Product Subcategory Comparison** chart comparing 2023 vs. 2022 sales across 17 subcategories (Phones, Chairs, Binders, Storage, Copiers, etc.), paired with a profit/loss chart by subcategory — Machines, Envelopes, and Fasteners are flagged as loss-making
+- **Weekly Sales & Profit Trends** chart showing current-year weekly sales and profit against the yearly average ($14K sales avg, $2K profit avg), with above/below-average weeks color-coded
+- **Dynamic Year Selection** filter to view historical data for any year
+- Filters for product information (category, subcategory) and location (region, state, city)
 
-### 4. Build Dashboard
-- Designed a container structure for organizing the dashboard layout.
-- Assembled all charts within the container framework.
-- Applied final formatting:
-  - Distributed objects evenly across the dashboard.
-  - Adjusted colors, sizes, and other formatting details.
-  - Ensured all charts fit within the "Entire View" setting.
-  - Added legends, inner/outer padding, and necessary spacing.
-  - Incorporated dynamic filters and interactive icons for seamless navigation.
+**Business Value**
+
+- Gives a quick, executive-level read on sales and profit performance across time
+- Flags underperforming subcategories and weeks for pricing or promotional review
+- Supports year-over-year benchmarking for planning and forecasting
+
+---
+
+![Sales Dashboard](screenshots/sales-dashboard.png)
+
+---
+
+### 2️⃣ Customer Dashboard
+
+**Business Requirement** Help marketing and management teams understand customer segments, order behavior, and customer value to improve satisfaction and retention.
+
+**Key Features**
+
+- **KPI Overview** cards summarizing total customers, total sales per customer, and total orders for the current and previous years
+- **Customer Trends** chart presenting monthly data for each KPI, current year vs. previous year, with highest and lowest months called out
+- **Customer Distribution by Number of Orders** chart showing how customers are distributed by order count, surfacing loyalty and engagement patterns
+- **Top 10 Customers by Profit** table listing rank, number of orders, current sales, profit, and last order date for the most profitable customers — topped by Raymond Buch ($6,781 profit, $14,203 sales, 3 orders) and Hunter Lopez ($5,046 profit, $10,523 sales, 2 orders)
+- Same dynamic year selection and product/location filters as the Sales Dashboard, for consistent drill-down
+- Interactive navigation icon linking back to the Sales Dashboard
+
+**Business Value**
+
+- Identifies high-value customers for retention and account management focus
+- Reveals engagement patterns through order-count distribution, useful for loyalty program design
+- Gives marketing a clear, filterable view of customer trends over time
+
+---
+
+![Customer Dashboard](screenshots/customer-dashboard.png)
+
+---
+
+## 🛠 Tools & Technologies Used
+
+- **Tableau Desktop**
+- Calculated Fields — KPI logic, year-over-year comparisons, above/below-average flags
+- Data Modeling — connecting and structuring the sales/customer data source, renaming fields and tables for clarity, verifying data types
+- Container-Based Layout — vertical and horizontal containers for a flexible, organized dashboard structure
+- Interactive Filters & Navigation Icons — dynamic year selection, category/location filters, dashboard-to-dashboard navigation
+- Dashboard Mockups — pre-build layout planning for both dashboards and their container structure
+
+---
+
+## 📈 Business Impact
+
+This dashboard pair enables sales and marketing stakeholders to:
+
+- Track sales, profit, and quantity performance at a glance, year over year
+- Spot top and bottom performing months, subcategories, and weeks
+- Understand customer segments by order behavior and loyalty
+- Identify and prioritize the most profitable customers for retention
+- Filter any view by product or location to drill into specific segments
+
+---
+
+## 📚 Key Learnings
+
+- Designing two interconnected dashboards with consistent navigation and filtering
+- Building calculated fields for year-over-year and above/below-average comparisons
+- Using container-based layouts in Tableau for a clean, responsive design
+- Planning dashboard layout with mockups before development
+- Translating written user requirements into a working analytics product
+
+---
+
+## 🚀 Future Enhancements
+
+- Customer segmentation using RFM (Recency, Frequency, Monetary) analysis
+- Cohort-based retention tracking
+- Predictive churn modeling for at-risk customers
+- Automated data refresh from a live data source
+
+---
+
+📌 GitHub Repository:
+<https://github.com/whoisaustin7/Sales_Customer_Dashboard>
 
 
+This project was built against formal **user requirements** covering the Sales and Customer dashboards, using Tableau Desktop and calculated fields for all modeling and visualizations.
